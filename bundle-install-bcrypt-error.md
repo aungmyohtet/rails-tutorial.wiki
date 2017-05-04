@@ -1,0 +1,1 @@
+https://www.alib.jp/entries/bcrypt_ext_load_error_on_ruby21x
